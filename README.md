@@ -4,6 +4,20 @@
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
 
+## Skyline coverage
+
+[Torre Branca](models/it/lom/milano/torre-branca.glb) in [Parco Sempione](https://many.town/#45.4744858,9.1729516,233.7,181.2,-21.3) has an open steel frame, spiral stair and observation cabin. The skyline collection also includes the CityLife towers, both towers of Bosco Verticale, Genoa’s Matitone and Rome’s Gazometro.
+
+The [coverage check](check_skyline.py) flags mapped buildings and parts at least **80 m tall or 25 storeys** across the six city regions. Each building gets its own GLB. A model can cover several parts, such as a tower and its aerial. The scan uses explicit height and level tags on closed outlines and multipolygons. It cannot detect buildings missing both tags or establish whether a model is visible on the live map.
+
+The [workflow](.github/workflows/skyline.yml) checks the latest extracts weekly and on changes to the models or catalogue. A failure lists the OSM objects to review. To run it locally with Python 3.11+, install `osmium` and `shapely`, then run this from the package directory with the three Geofabrik extracts on disk.
+
+```sh
+python check_skyline.py ../many-town/regions/it centro.osm.pbf nord-ovest.osm.pbf nord-est.osm.pbf
+```
+
+## Selected landmarks
+
 ![Six Italian landmarks rendered by many-town](preview.png)
 
 | City | 3D model | Map location |
