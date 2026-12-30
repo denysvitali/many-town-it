@@ -1,6 +1,8 @@
 # many-town-it
 
-Six Italian landmarks for [many.town](https://many.town), modelled at real-world scale.
+[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds a detailed landmark to each city.
+
+The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
 
 ![Six Italian landmarks rendered by many-town](preview.png)
 
