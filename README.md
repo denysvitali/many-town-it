@@ -1,6 +1,6 @@
 # many-town-it
 
-[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds a detailed landmark to each city.
+[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds landmarks in each city, including ten around [Piazza San Marco](https://many.town/venezia/) in Venice.
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
 
@@ -14,6 +14,15 @@ The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it
 | Roma (Rome) | [Colosseo](models/it/laz/roma/colosseo.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.8901986&mlon=12.4923196#map=19/41.8901986/12.4923196) |
 | Trieste | [Faro della Vittoria](models/it/fvg/trieste/faro-della-vittoria.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.6756261&mlon=13.7569915#map=19/45.6756261/13.7569915) |
 | Venezia (Venice) | [Campanile di San Marco](models/it/ven/venezia/campanile-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4340361&mlon=12.33904428#map=19/45.4340361/12.33904428) |
+| Venezia (Venice) | [Palazzo Ducale](models/it/ven/venezia/palazzo-ducale.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138803915) |
+| Venezia (Venice) | [Basilica di San Marco](models/it/ven/venezia/basilica-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138800932) |
+| Venezia (Venice) | [Biblioteca Nazionale Marciana](models/it/ven/venezia/biblioteca-marciana.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/206333242) |
+| Venezia (Venice) | [Procuratie Nuove](models/it/ven/venezia/procuratie-nuove.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138803888) |
+| Venezia (Venice) | [Procuratie Vecchie](models/it/ven/venezia/procuratie-vecchie.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/410344923) |
+| Venezia (Venice) | [Procuratie Nuovissime](models/it/ven/venezia/ala-napoleonica.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/410344936) |
+| Venezia (Venice) | [Torre dell'orologio](models/it/ven/venezia/torre-dell-orologio.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/410344943) |
+| Venezia (Venice) | [Colonna di San Marco](models/it/ven/venezia/colonna-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/430963095) |
+| Venezia (Venice) | [Colonna di San Teodoro](models/it/ven/venezia/colonna-di-san-teodoro.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/431003750) |
 
 ## Sources and licences
 
