@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "project": {
+    "name": "many-town-it",
+    "url": "https://github.com/denysvitali/many-town-it/",
+    "credit": "Denys Vitali"
+  },
+  "confirmed": {
+    "by": "Denys Vitali",
+    "date": "2026-12-30",
+    "own_work": true,
+    "licence": "CC0-1.0"
+  },
+  "sources": [
+    {
+      "id": "many-town-it",
+      "name": "Modelled for many-town-it",
+      "url": "https://github.com/denysvitali/many-town-it/",
+      "own": true,
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL-1.0",
+      "version": "2026-12-30"
+    }
+  ]
+}

@@ -1,1 +1,32 @@
 # many-town-it
+
+Six Italian landmarks for [many.town](https://many.town), modelled at real-world scale.
+
+![Six Italian landmarks rendered by many-town](preview.png)
+
+| City | 3D model | Map location |
+| --- | --- | --- |
+| Firenze (Florence) | [Campanile di Giotto](models/it/tos/firenze/campanile-di-giotto.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.77284905&mlon=11.25569695#map=19/43.77284905/11.25569695) |
+| Genova (Genoa) | [Lanterna di Genova](models/it/lig/genova/lanterna.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.4045519&mlon=8.9046428#map=19/44.4045519/8.9046428) |
+| Milano (Milan) | [Arco della Pace](models/it/lom/milano/arco-della-pace.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4756924&mlon=9.1724253#map=19/45.4756924/9.1724253) |
+| Roma (Rome) | [Colosseo](models/it/laz/roma/colosseo.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.8901986&mlon=12.4923196#map=19/41.8901986/12.4923196) |
+| Trieste | [Faro della Vittoria](models/it/fvg/trieste/faro-della-vittoria.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.6756261&mlon=13.7569915#map=19/45.6756261/13.7569915) |
+| Venezia (Venice) | [Campanile di San Marco](models/it/ven/venezia/campanile-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4340361&mlon=12.33904428#map=19/45.4340361/12.33904428) |
+
+## Sources and licences
+
+- **Denys Vitali** · Original models for [many-town-it](https://github.com/denysvitali/many-town-it), released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- **© OpenStreetMap contributors** · Map data under the [Open Database Licence](https://www.openstreetmap.org/copyright).
+
+See [landmark sources](SOURCES.md) for dimensions, placement and approximate details.
+
+## Checking changes
+
+The [Many Town registry](https://github.com/denysvitali/many-town/blob/main/towns/it.toml) follows `main`. With the [many-town CLI](https://github.com/denysvitali/many-town) on your path, run these commands from this repository to check and preview the package.
+
+```sh
+out=$(mktemp -d)
+cp -R manifest.json features.jsonl models "$out/"
+many-town check "$out"
+many-town render "$out" "$out-preview"
+```

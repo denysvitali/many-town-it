@@ -1,5 +1,0 @@
-### Firenze — Campanile di Giotto
-
-- [OpenStreetMap way 251650632, v18](https://www.openstreetmap.org/way/251650632/history/18) supplies the footprint, name and 85 m height (© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)). The model uses the footprint centroid, with the north axis baked about 1.1° east of true north and the [entrance](https://www.openstreetmap.org/node/4129833605) on the east.
-- [Opera di Santa Maria del Fiore](https://duomo.firenze.it/it/scopri/campanile-di-giotto) describes the roughly 15 m square base, 84.7 m crown, three galleries, marble colours and sculpture. The roof cap reaches the mapped 85 m.
-- Original inferred geometry by many-town-it (CC0-1.0). [Elevation](https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg) and [corner view](https://commons.wikimedia.org/wiki/File:046_Campanile.jpg) on Wikimedia Commons informed proportions. Piers are regularised. Tracery, sculpture, inlays, bell arrangement and terrace roof are approximate. No imagery embedded.

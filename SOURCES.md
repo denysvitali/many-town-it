@@ -1,0 +1,38 @@
+# Landmark sources
+
+The models are architectural interpretations. Each entry describes the references and the details that were approximated.
+
+## Firenze · Campanile di Giotto
+
+- [OpenStreetMap way 251650632, v18](https://www.openstreetmap.org/way/251650632/history/18) supplies the footprint, name and 85 m height (© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)). The model uses the footprint centroid, with the north axis baked about 1.1° east of true north and the [entrance](https://www.openstreetmap.org/node/4129833605) on the east.
+- [Opera di Santa Maria del Fiore](https://duomo.firenze.it/it/scopri/campanile-di-giotto) describes the roughly 15 m square base, 84.7 m crown, three galleries, marble colours and sculpture. The roof cap reaches the mapped 85 m.
+- Original inferred geometry by many-town-it (CC0-1.0). [Elevation](https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg) and [corner view](https://commons.wikimedia.org/wiki/File:046_Campanile.jpg) on Wikimedia Commons informed proportions. Piers are regularised. Tracery, sculpture, inlays, bell arrangement and terrace roof are approximate. No imagery embedded.
+
+## Genova · Lanterna di Genova
+
+- [OpenStreetMap relation 19515124](https://www.openstreetmap.org/relation/19515124) supplies the name, 77 m height and [outer ring](https://www.openstreetmap.org/way/245280430). The four corners set the centre and rotation (north wall runs about 12.5° south of east). The [museum](https://www.lanternadigenova.com/) gives 36 m, 33.95 m and 7.05 m for the two stages and lantern, used in preference to OSM part heights. The [40 m rock](https://www.museidigenova.it/it/complesso-monumentale-della-lanterna) and neighbouring fortifications are excluded.
+- The original CC0 model approximates the battered foot, shaft widths, openings, corbels, city-facing arms, lantern equipment and colours from Commons views by day ([tower](https://commons.wikimedia.org/wiki/File:Genova_-_La_Lanterna.JPG), [opposite face](https://commons.wikimedia.org/wiki/File:Lanterna_di_Genova_fotografata_da_sud_by_Stephen_Kleckner.jpg)) and [at dusk](https://commons.wikimedia.org/wiki/File:Genova,_A_Lanterna.jpg). No photographs embedded.
+
+## Milano · Arco della Pace
+
+- [OpenStreetMap relation 18237414](https://www.openstreetmap.org/relation/18237414) (© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)) supplies the name and joined outer ring. Centre 45.4756924 N, 9.1724253 E. The long edges run about 44.6° north of east. The [Sestiga faces the city](https://tour.milan.it/it/milano/cosa-vedere/dettagli/arco-della-pace-porta-sempione) to the southeast.
+- [Lombardia Beni Culturali](https://www.lombardiabeniculturali.it/architetture/schede-complete/LMD80-00431/) gives 24 m wide, 25 m high, Crevola marble over Baveno granite and the bronze groups. [Italian Wikipedia](https://it.wikipedia.org/wiki/Arco_della_Pace) gives a 14.24 m central opening and the inscriptions. The model interprets 25 m as the masonry height, with the staff reaching about 31 m overall. Depth and projecting cornices are estimated from the OSM envelope and façade proportions.
+- Original inferred geometry (CC0-1.0). [Front view](https://commons.wikimedia.org/wiki/File:Triumphal_arch_in_Milan_(8870285141).jpg) and [vaults](https://commons.wikimedia.org/wiki/File:Arcopacemilano.jpg) on Wikimedia Commons informed the proportions. Relief scenes, end panels, lettering, capitals, horses and figures are stylised. No imagery embedded.
+
+## Roma · Colosseo
+
+- [OpenStreetMap relation 1834818, v69](https://www.openstreetmap.org/relation/1834818/history/69) (© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)). Four outer ways joined unchanged. Fitting the outer and recessed arcs gives a centre of 41.8901986° N, 12.4923196° E and long-axis bearing of 108.8°, baked into the mesh.
+- [Dimensions and surviving northern wall](https://en.wikipedia.org/wiki/Colosseum#Physical_description) and [Italian architectural description and restorations](https://it.wikipedia.org/wiki/Colosseo) inform the original CC0 model. The fitted full ellipse is about 189 × 154 m against a published 189 × 156 m. The attic reaches 48.5 m.
+- Inferred 80-bay rhythm, brick buttresses, broken wall profiles, seating, finishes and exposed hypogeum. The arena deck is raised to keep the substructures visible on flat ground. No imagery or third-party mesh used.
+
+## Trieste · Faro della Vittoria
+
+- [OpenStreetMap way 36428883, v11](https://www.openstreetmap.org/way/36428883/history/11) (© OpenStreetMap contributors, ODbL) supplies the name, centre and circular outline, about 16.7 m across. The [entrance](https://www.openstreetmap.org/node/424764248) and [approach](https://www.openstreetmap.org/way/851138104) place the door northeast. The projecting memorial faces roughly 221° by inference.
+- [ERPAC’s guide](https://farodellavittoria.it/storia-e-guida/) gives 67.85 m overall, including the 7.20 m Victory, and an 8.60 m sailor. Used those dimensions over OSM’s conflicting 57 m tag. [Tecnipe](https://www.tecnipe.it/settori-2/ediliziapubblicaeprivata/edilizia-faro-della-vittoria-di-trieste/) gives the 17.84 m and 44.19 m transitions.
+- Original inferred geometry, CC0-1.0. [Commons photograph](https://commons.wikimedia.org/wiki/File:Trieste_-_Faro_della_Vittoria_006.jpg) informed the fluting, galleries, lantern and sculptures. Their profiles, colours, anchor, [inscription](https://it.wikipedia.org/wiki/Faro_della_Vittoria_(Trieste)), openings and rear steps are approximate. No imagery embedded.
+
+## Venezia · Campanile di San Marco
+
+[OpenStreetMap way 252637693](https://www.openstreetmap.org/way/252637693/history/32) (© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)) supplies the outline, name and 98.6 m height. The four main corners give a roughly 12.4 × 12.7 m base and a north face pointing 19.5° west of north. Rotation is baked in.
+
+[Architectural description and rebuilding history](https://en.wikipedia.org/wiki/St_Mark%27s_Campanile) corroborate the height, roughly 12 m shaft width and relief directions. Commons views of the [tower](https://commons.wikimedia.org/wiki/File:Campanile_of_St._Mark%27s_Basilica_-_remote_view.jpg), [belfry](https://commons.wikimedia.org/wiki/File:Campanile_of_St._Mark%27s_Basilica_Kozuch_05.JPG), [attic](https://commons.wikimedia.org/wiki/File:Campanile_of_St._Mark%27s_Basilica_Kozuch_03.JPG) and [Gabriel](https://commons.wikimedia.org/wiki/File:Campanile_of_St._Mark%27s_Basilica_-_Details_-_Weathervane_angel.jpg) informed proportions only. Original inferred geometry (many-town-it, CC0-1.0). Tier heights, openings, north portal, bells, sculpture and colours are approximate. The adjoining Loggetta is outside this footprint.
