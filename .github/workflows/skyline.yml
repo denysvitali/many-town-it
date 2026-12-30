@@ -1,4 +1,4 @@
-name: Skyline coverage
+name: 3D landmark coverage
 on:
   workflow_dispatch:
   schedule:
@@ -9,6 +9,7 @@ on:
       - features.jsonl
       - models/**
       - check_skyline.py
+      - test_skyline.py
       - .github/workflows/skyline.yml
 
 permissions:
@@ -26,6 +27,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install osmium==4.4.0 shapely==2.2.0
+      - name: Test the landmark rules and models
+        run: python -m unittest -v
       - name: Read the published tile boundaries and latest Italian extracts
         run: |
           mkdir -p "$RUNNER_TEMP/regions"
@@ -35,5 +38,5 @@ jobs:
           for area in centro nord-ovest nord-est; do
             curl -fsSL --retry 4 "https://download.geofabrik.de/europe/italy/$area/$area-latest.osm.pbf" -o "$RUNNER_TEMP/$area.osm.pbf"
           done
-      - name: Check buildings and parts
+      - name: Check landmarks, buildings, towers and bridges
         run: python check_skyline.py "$RUNNER_TEMP/regions" "$RUNNER_TEMP"/{centro,nord-ovest,nord-est}.osm.pbf

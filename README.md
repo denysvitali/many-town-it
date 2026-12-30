@@ -1,8 +1,10 @@
 # many-town-it
 
-[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. In Venice, this package adds fourteen landmarks around [Piazza San Marco](https://many.town/venezia/), five at [Rialto](https://many.town/#45.4375965,12.3352914,55.1,44.9,-34.5) and the church of San Nicola da Tolentino at the bend in [Rio dei Tolentini](https://many.town/#45.4395536,12.3206252,41.3,152.4,-32.1).
+[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds original 3D landmarks, from the shops and arches of [Ponte Vecchio](models/it/tos/firenze/ponte-vecchio.glb) to the steel frame of [Torre Branca](models/it/lom/milano/torre-branca.glb) in [Parco Sempione](https://many.town/#45.4744858,9.1729516,233.7,181.2,-21.3).
 
-The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
+![Nine landmark models rendered by many-town, including Ponte Vecchio, the cathedral and Palazzo Vecchio in Firenze](landmarks.png)
+
+The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover tiles intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads.
 
 ## Motorways and rest areas
 
@@ -23,30 +25,52 @@ The other 1,703 records have an empty `models` list. The [earlier template model
 
 Run `python3 check_motorways.py` with Python 3.11+ to check tile coverage, road references and model links. See [sources and selection limits](SOURCES.md#motorways-and-rest-areas).
 
-## Skyline coverage
+## 3D landmark coverage
 
-[Torre Branca](models/it/lom/milano/torre-branca.glb) in [Parco Sempione](https://many.town/#45.4744858,9.1729516,233.7,181.2,-21.3) has an open steel frame, spiral stair and observation cabin. The skyline collection also includes the CityLife towers, both towers of Bosco Verticale, Genoa’s Matitone and Rome’s Gazometro.
+**Every relevant landmark needs a 3D model.** Include recognizable local landmarks even when measurements are missing. The [automated survey](check_skyline.py) sets a minimum across all six regions. Meeting any one threshold in a row requires a model.
 
-The [coverage check](check_skyline.py) flags mapped buildings and parts at least **80 m tall or 25 storeys** across the six city regions. Each building gets its own GLB. A model can cover several parts, such as a tower and its aerial. The scan uses explicit height and level tags on closed outlines and multipolygons. It cannot detect buildings missing both tags or establish whether a model is visible on the live map.
+| Mapped structure | When a model is required |
+| --- | --- |
+| Building or building part | 70 m high, 22 storeys or 300 m across |
+| Tower, mast, lighthouse, water tower or chimney | 50 m high, or a named, documented historic tower |
+| Bridge | 60 m for a named or documented deck, historic bridge or explicit bridge name. 100 m for a route named Ponte, Viadotto, Passerella or Cavalcavia. 300 m for any other deck or road, rail or water crossing |
+| Stadium or documented historic, civic, religious or visitor landmark | 50 m high, 100 m across or 100,000 m³ |
+| Other documented building | 200 m across or 250,000 m³ |
 
-The [workflow](.github/workflows/skyline.yml) checks the latest extracts weekly and on changes to the models or catalogue. A failure lists the OSM objects to review. To run it locally with Python 3.11+, install `osmium` and `shapely`, then run this from the package directory with the three Geofabrik extracts on disk.
+A Wikidata, Wikipedia or heritage tag counts as documentation. Width is the longer side of the smallest rotated rectangle around the footprint. Open bridge ways use their path length. Estimated volume is the footprint area excluding courtyards times the mapped height, or 3.2 m per storey, or 15 m when both are missing. These estimates only select candidates for review.
+
+Link each model to its OpenStreetMap objects in `same`. One building can represent nested parts and one deck can carry several routes. The survey checks for more than half of a part’s area or route’s length inside the corresponding modelled footprint. Divide long structures into adjoining sections so every vertex stays within 250 m east or west and 250 m north or south of its model origin. Keep the same OSM reference on each section.
+
+The [workflow](.github/workflows/skyline.yml) runs weekly and on catalogue, model or survey changes. It checks mesh bounds and selected landmarks offline, then scans the latest Geofabrik extracts. Failures identify the city, OSM ID and measurement. Missing map data can hide candidates, and a green audit cannot confirm visibility on the published map.
+
+Run locally with Python 3.11+ and the three Italian extracts on disk.
 
 ```sh
+python -m pip install osmium==4.4.0 shapely==2.2.0
+python -m unittest
 python check_skyline.py ../many-town/regions/it centro.osm.pbf nord-ovest.osm.pbf nord-est.osm.pbf
 ```
 
 ## Selected landmarks
 
-![Six Italian landmarks rendered by many-town](preview.png)
+[Compare six models with their mapped footprints](preview.png).
 
 | City | 3D model | Map location |
 | --- | --- | --- |
+| Firenze (Florence) | [Ponte Vecchio](models/it/tos/firenze/ponte-vecchio.glb) | [OpenStreetMap](https://www.openstreetmap.org/relation/5342094) |
+| Firenze (Florence) | [Cattedrale di Santa Maria del Fiore](models/it/tos/firenze/santa-maria-del-fiore.glb) and [dome](models/it/tos/firenze/cupola-del-brunelleschi.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/43768260) |
+| Firenze (Florence) | [Palazzo Vecchio](models/it/tos/firenze/palazzo-vecchio.glb) and [Torre di Arnolfo](models/it/tos/firenze/torre-di-arnolfo.glb) | [OpenStreetMap](https://www.openstreetmap.org/relation/1461712) |
 | Firenze (Florence) | [Campanile di Giotto](models/it/tos/firenze/campanile-di-giotto.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.77284905&mlon=11.25569695#map=19/43.77284905/11.25569695) |
+| Genova (Genoa) | [Ponte Genova San Giorgio](models/it/lig/genova/ponte-genova-san-giorgio.glb) and [second section](models/it/lig/genova/ponte-genova-san-giorgio-tratto-2.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/776349623) |
 | Genova (Genoa) | [Lanterna di Genova](models/it/lig/genova/lanterna.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.4045519&mlon=8.9046428#map=19/44.4045519/8.9046428) |
+| Milano (Milan) | [Duomo di Milano](models/it/lom/milano/duomo-di-milano.glb) and [central spire](models/it/lom/milano/guglia-maggiore-duomo.glb) | [OpenStreetMap](https://www.openstreetmap.org/relation/18017026) |
 | Milano (Milan) | [Arco della Pace](models/it/lom/milano/arco-della-pace.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4756924&mlon=9.1724253#map=19/45.4756924/9.1724253) |
 | Milano (Milan) | [Torre al Parco](models/it/lom/milano/torre-al-parco.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/45425086) |
+| Roma (Rome) | [Ponte Sant’Angelo](models/it/laz/roma/ponte-sant-angelo.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/134399943) |
 | Roma (Rome) | [Colosseo](models/it/laz/roma/colosseo.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.8901986&mlon=12.4923196#map=19/41.8901986/12.4923196) |
+| Trieste | [Castello di Miramare](models/it/fvg/trieste/castello-di-miramare.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/361092895) |
 | Trieste | [Faro della Vittoria](models/it/fvg/trieste/faro-della-vittoria.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.6756261&mlon=13.7569915#map=19/45.6756261/13.7569915) |
+| Venezia (Venice) | [Ponte dell’Accademia](models/it/ven/venezia/ponte-dell-accademia.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/556239027) |
 | Venezia (Venice) | [Campanile di San Marco](models/it/ven/venezia/campanile-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4340361&mlon=12.33904428#map=19/45.4340361/12.33904428) |
 | Venezia (Venice) | [Palazzo Ducale](models/it/ven/venezia/palazzo-ducale.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138803915) |
 | Venezia (Venice) | [Basilica di San Marco](models/it/ven/venezia/basilica-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138800932) |
@@ -68,7 +92,7 @@ python check_skyline.py ../many-town/regions/it centro.osm.pbf nord-ovest.osm.pb
 | Venezia (Venice) | [Palazzo Civran](models/it/ven/venezia/palazzo-civran.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/449268089) |
 | Venezia (Venice) | [San Nicola da Tolentino](models/it/ven/venezia/san-nicola-da-tolentino.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138841815) |
 
-The Venice layout also places [gondolas](models/it/ven/venezia/gondola.glb) alongside the piers, [lanterns](models/it/ven/venezia/fanale.glb) on the Piazzetta and [café tables](models/it/ven/venezia/caffe.glb) along the arcades.
+Explore [Piazza San Marco](https://many.town/venezia/), [Rialto](https://many.town/#45.4375965,12.3352914,55.1,44.9,-34.5) and [Rio dei Tolentini](https://many.town/#45.4395536,12.3206252,41.3,152.4,-32.1). The Venice layout also places [gondolas](models/it/ven/venezia/gondola.glb) alongside the piers, [lanterns](models/it/ven/venezia/fanale.glb) on the Piazzetta and [café tables](models/it/ven/venezia/caffe.glb) along the arcades.
 
 ## Sources and licences
 
