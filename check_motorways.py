@@ -1,4 +1,4 @@
-"""Verify the links between the two GeoJSON layers, region and GLB catalogue."""
+"""Verify the GeoJSON layers, region, model references and GLB catalogue."""
 import gzip
 import json
 import math
@@ -69,6 +69,19 @@ def main():
         for polygon in coords:
             assert cells.issuperset(crossed(polygon[0])), stop["id"]
 
+    stop_ids = {s["id"] for s in stops}
+    layouts = {}
+    with gzip.open(ROOT / "layouts.geojson.gz") as source:
+        for feature in json.load(source)["features"]:
+            key = feature["id"]
+            props = feature["properties"]
+            nearby = set(props["stops"])
+            assert key not in layouts and nearby and nearby <= stop_ids, key
+            expected = "LineString" if "highway" in props else "Polygon"
+            assert feature["geometry"]["type"] == expected, key
+            layouts[key] = nearby
+
+    references = (ROOT / "MOTORWAYS.md").read_text()
     models = set()
     with (ROOT / "features.jsonl").open() as catalogue:
         for f in map(json.loads, catalogue):
@@ -76,9 +89,15 @@ def main():
             if key.startswith("it/motorways/"):
                 assert key not in models and (ROOT / f["model"]["file"]).is_file(), key
                 assert cells.issuperset(crossed([f["at"][::-1]])), key
+                assert f'({f["model"]["file"]})' in references, key
+                way = f["same"][0].removeprefix("osm:")
+                for stop in stops:
+                    if key in stop["properties"]["models"]:
+                        assert stop["id"] in layouts[way], (key, stop["id"])
                 models.add(key)
     assert linked == models, linked ^ models
     print(Counter(r["highway"] for r in roads.values()))
+    print(f"{len(layouts)} layout ways near {len(set().union(*layouts.values()))} stops")
     print(f"{len(cells)} tiles, {len(stops)} stop records, {len(models)} models")
 
 

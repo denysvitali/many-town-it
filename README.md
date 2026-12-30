@@ -12,14 +12,13 @@ The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it
 
 The [stop index](stops.geojson) covers 968 service areas, 720 rest areas and 17 additional food outlets. Each record points to the nearest main road by way ID. The 238 records marked `"autogrill":true` indicate a possible association with the brand. A single location can have multiple records.
 
-The active [catalogue](features.jsonl) includes two A8 restaurants at Lainate. Their shapes were checked against aerial and ground photographs. [Sources and remaining uncertainties](SOURCES.md#motorways-and-rest-areas) describe each reconstruction.
+The [layout layer](layouts.geojson.gz) adds 29,988 nearby features across 1,669 stop records. It includes mapped building footprints, access roads, paths and parking areas. Join each feature’s `properties.stops` array to the stop IDs. The nearest carriageway for every record is available in the highway layer.
 
-| Building | Modelled details |
-| --- | --- |
-| [Villoresi Ovest](models/it/motorways/autogrill-restaurant-214108591.glb) | Glazed rotunda, three split arches, suspended ring and open sign frame |
-| [Villoresi Est](models/it/motorways/autogrill-restaurant-227760393.glb) | Scalloped canopy, standing seams and tilted skylight |
+The [catalogue](features.jsonl) includes **90 exterior models linked to 100 stop records**. Ten bridges span both directions. Of the 238 records with an Autogrill flag, 49 have a linked building. Across the full index, 1,605 records have an empty `models` list. Some describe lay-bys with no mapped restaurant.
 
-The other 1,703 records have an empty `models` list. The [earlier template models](https://github.com/denysvitali/many-town-it/tree/c0be7e3/models/it/motorways) are archived in Git. Their façades and heights were generated without site-specific verification.
+[View all 90 renders](motorways.jpg) · [Compare each model with its photographic reference](MOTORWAYS.md)
+
+The models are approximations. In many cases the reference shows only the entrance, leaving other elevations and heights uncertain. [Source notes](SOURCES.md#motorways-and-rest-areas) describe the underlying measurements and limitations.
 
 [The region file](motorways.toml) gives the Many Town road builder 9,846 z14 tiles. To build locally, copy it to `regions/it/motorways.toml` in a Many Town checkout and follow the [corridor build instructions](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#motorway-coverage) with `it-motorways@1/308` for the first part. The builder reads the pinned OSM extract. The GeoJSON layers are for lookup and inspection. The region overlaps existing city regions and is left unpublished.
 
