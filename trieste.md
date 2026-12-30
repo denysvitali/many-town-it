@@ -1,0 +1,5 @@
+### Trieste · Faro della Vittoria
+
+- [OpenStreetMap way 36428883, v11](https://www.openstreetmap.org/way/36428883/history/11) (© OpenStreetMap contributors, ODbL) supplies the name, centre and circular outline, about 16.7 m across. The [entrance](https://www.openstreetmap.org/node/424764248) and [approach](https://www.openstreetmap.org/way/851138104) place the door northeast. The projecting memorial faces roughly 221° by inference.
+- [ERPAC’s guide](https://farodellavittoria.it/storia-e-guida/) gives 67.85 m overall, including the 7.20 m Victory, and an 8.60 m sailor. Used those dimensions over OSM’s conflicting 57 m tag. [Tecnipe](https://www.tecnipe.it/settori-2/ediliziapubblicaeprivata/edilizia-faro-della-vittoria-di-trieste/) gives the 17.84 m and 44.19 m transitions.
+- Original inferred geometry, CC0-1.0. [Commons photograph](https://commons.wikimedia.org/wiki/File:Trieste_-_Faro_della_Vittoria_006.jpg) informed the fluting, galleries, lantern and sculptures. Their profiles, colours, anchor, [inscription](https://it.wikipedia.org/wiki/Faro_della_Vittoria_(Trieste)), openings and rear steps are approximate. No imagery embedded.
