@@ -1,6 +1,6 @@
 # many-town-it
 
-[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds landmarks in each city, including fourteen around [Piazza San Marco](https://many.town/venezia/) in Venice.
+[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds landmarks in each city, including fourteen around [Piazza San Marco](https://many.town/venezia/) and five at [Rialto](https://many.town/#45.4375965,12.3352914,55.1,44.9,-34.5) in Venice.
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
 
@@ -27,6 +27,11 @@ The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it
 | Venezia (Venice) | [Pennone centrale](models/it/ven/venezia/pennone-centrale.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/452881879) |
 | Venezia (Venice) | [Pennone nord](models/it/ven/venezia/pennone-nord.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/452881884) |
 | Venezia (Venice) | [Loggetta del Sansovino](models/it/ven/venezia/loggetta-del-sansovino.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/252637694) |
+| Venezia (Venice) | [Ponte di Rialto](models/it/ven/venezia/ponte-di-rialto.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/1287188470) |
+| Venezia (Venice) | [Fontego dei Tedeschi](models/it/ven/venezia/fontego-dei-tedeschi.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138803475) |
+| Venezia (Venice) | [Palazzo dei Camerlenghi](models/it/ven/venezia/palazzo-dei-camerlenghi.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138800761) |
+| Venezia (Venice) | [Ca' Ruzzini](models/it/ven/venezia/ca-ruzzini.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/138800413) |
+| Venezia (Venice) | [Palazzo Civran](models/it/ven/venezia/palazzo-civran.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/449268089) |
 
 The Venice layout also places [gondolas](models/it/ven/venezia/gondola.glb) alongside the piers, [lanterns](models/it/ven/venezia/fanale.glb) on the Piazzetta and [café tables](models/it/ven/venezia/caffe.glb) along the arcades.
 
