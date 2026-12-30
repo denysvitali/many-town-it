@@ -4,6 +4,16 @@
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
 
+## Motorways and rest areas
+
+[Highways](highways.geojson.gz) contains 101,268 OpenStreetMap ways across Italy, including motorway and trunk carriageways and their ramps. Unzip it to open the lines in a GIS alongside [the stops](stops.geojson). Both layers use longitude, latitude.
+
+The stop index covers 968 service areas, 720 rest areas and 17 additional food outlets. Each record links to the nearest main road by way ID and lists the IDs of its [3D models](models/it/motorways/) in [the catalogue](features.jsonl). Search for `"autogrill":true` to find 238 records associated with Autogrill. Opposite sides can share a [bridge restaurant](models/it/motorways/autogrill-bridge-154392995.glb). Of 1,705 records, 937 have models. Parking areas and other stops without a selected building have an empty list.
+
+[The region file](motorways.toml) gives the Many Town road builder 9,846 z14 tiles. To build locally, copy it to `regions/it/motorways.toml` in a Many Town checkout and follow the [corridor build instructions](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#motorway-coverage) with `it-motorways@1/308` for the first part. The builder reads the pinned OSM extract. The GeoJSON layers are for lookup and inspection. The region overlaps existing city regions and is left unpublished.
+
+Run `python3 check_motorways.py` with Python 3.11+ to check tile coverage, road references and model links. See [sources and selection limits](SOURCES.md#motorways-and-rest-areas).
+
 ## Skyline coverage
 
 [Torre Branca](models/it/lom/milano/torre-branca.glb) in [Parco Sempione](https://many.town/#45.4744858,9.1729516,233.7,181.2,-21.3) has an open steel frame, spiral stair and observation cabin. The skyline collection also includes the CityLife towers, both towers of Bosco Verticale, Genoa’s Matitone and Rome’s Gazometro.

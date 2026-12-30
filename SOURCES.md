@@ -2,6 +2,16 @@
 
 The models are architectural interpretations. Each entry describes the references and the details that were approximated.
 
+## Motorways and rest areas
+
+[Geofabrik’s Italy extract of 29 December 2026](https://download.geofabrik.de/europe/italy/italy-261229.osm.pbf) supplies the road geometry, tags, site records and building outlines. © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright). The two GeoJSON layers are derived databases under ODbL. The checksum is in [motorways.toml](motorways.toml). Complete ways can extend over the border.
+
+- Roads include all ways tagged `motorway`, `trunk`, `motorway_link` or `trunk_link` in that extract. Attributes retain OSM spelling, including shared route numbers. The region follows the lines between nodes, including bridges and tunnels.
+- Stops include `highway=services` and `rest_area` objects with centres within roughly 180 m of a mainline, plus nearby Autogrill food outlets within roughly 150 m. Site relations without outlines use the convex hull of their members. Some mapped objects describe the same location. Distances use a national approximation of 82 km per degree east and 111 km per degree north. Proximity can include a local road stop or miss a distant one. It does not establish access or travel direction.
+- The Autogrill flag uses mapped names, brands and operators on sites, food outlets and buildings. Amenities come from selected OSM objects within areas or near point stops. An absent tag or empty list gives no assurance about available services.
+- The 2,478 original GLBs use closed building ways and local metre coordinates. The catalogue links each to its OSM way. Uses are inferred from tags, nearby amenities and footprint size. Shop fronts, lettering, colours, roof equipment, columns, pumps and heights are illustrative. Eleven bridge restaurants have raised dining rooms and supports set back from the carriageways. These models do not establish clearances.
+- On the A8, [Villoresi Ovest](models/it/motorways/autogrill-restaurant-214108591.glb) interprets the [three arches and historical 51 m sign](https://www.autogrill.com/it/storie/autogrill-1958-la-rinascita-di-villoresi-ovest) and [glazed central volume](https://www.autogrill.it/en/location/villoresi-ovest/). [Villoresi Est](models/it/motorways/autogrill-restaurant-227760393.glb) takes its 27.5 m roof profile from [Autogrill’s sustainability report](https://www.autogrill.com/sites/default/files/atg_sosten_2014_eng.pdf#page=96). The curves and roof positions are approximate.
+
 ## Firenze · Campanile di Giotto
 
 - [OpenStreetMap way 251650632, v18](https://www.openstreetmap.org/way/251650632/history/18) supplies the footprint, name and 85 m height (© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)). The model uses the footprint centroid, with the north axis baked about 1.1° east of true north and the [entrance](https://www.openstreetmap.org/node/4129833605) on the east.
