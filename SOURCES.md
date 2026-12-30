@@ -71,3 +71,7 @@ The remaining skyline additions use the 29 December 2026 [Geofabrik Italy extrac
 - In Milan, the Torre Lombardia footprint combines its two mapped wings. Isozaki includes the separately mapped aerial. The Duomo model covers the central spire group only. Both Bosco Verticale towers are included.
 - In Florence, the dome and Torre di Arnolfo replace the tall parts of their respective buildings. In Rome the St Peter’s model includes the basilica and dome. Eurosky includes both rooftop solar arrays.
 - Two unlikely tags are treated as review cases. [B&B Cerila](https://www.openstreetmap.org/way/1223432201) has a 142 m tag on a small residential footprint. Its three storeys are an estimate. In Genoa the [central part tagged 43 levels](https://www.openstreetmap.org/way/1345031664) is modelled with four storeys to match the [west](https://www.openstreetmap.org/way/1345031663) and [east](https://www.openstreetmap.org/way/1345031665) wings. Neither estimate is a surveyed height.
+
+## Milano · Torre al Parco
+
+[OpenStreetMap way 45425086](https://www.openstreetmap.org/way/45425086) supplies the L-shaped footprint, name and 60 m height. The [Lombardia Beni Culturali record and photographs](https://www.lombardiabeniculturali.it/architetture900/schede/p4010-00192/) informed the grey render, red shades, corner terraces, glazed verandas and rooftop terrace. This is an original CC0 interpretation. The balcony enclosures, shade positions, roof equipment and floor spacing are approximate. No imagery is embedded.

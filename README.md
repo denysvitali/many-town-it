@@ -25,6 +25,7 @@ python check_skyline.py ../many-town/regions/it centro.osm.pbf nord-ovest.osm.pb
 | Firenze (Florence) | [Campanile di Giotto](models/it/tos/firenze/campanile-di-giotto.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.77284905&mlon=11.25569695#map=19/43.77284905/11.25569695) |
 | Genova (Genoa) | [Lanterna di Genova](models/it/lig/genova/lanterna.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.4045519&mlon=8.9046428#map=19/44.4045519/8.9046428) |
 | Milano (Milan) | [Arco della Pace](models/it/lom/milano/arco-della-pace.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4756924&mlon=9.1724253#map=19/45.4756924/9.1724253) |
+| Milano (Milan) | [Torre al Parco](models/it/lom/milano/torre-al-parco.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/45425086) |
 | Roma (Rome) | [Colosseo](models/it/laz/roma/colosseo.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.8901986&mlon=12.4923196#map=19/41.8901986/12.4923196) |
 | Trieste | [Faro della Vittoria](models/it/fvg/trieste/faro-della-vittoria.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.6756261&mlon=13.7569915#map=19/45.6756261/13.7569915) |
 | Venezia (Venice) | [Campanile di San Marco](models/it/ven/venezia/campanile-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.4340361&mlon=12.33904428#map=19/45.4340361/12.33904428) |
