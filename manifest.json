@@ -25,6 +25,14 @@
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL-1.0",
       "version": "2026-12-30"
+    },
+    {
+      "id": "lombardia-2024",
+      "name": "Ortofoto 2024 © MASAF, AgEA / Regione Lombardia",
+      "licence": "CC-BY-4.0",
+      "url": "https://www.cartografia.servizirl.it/arcgis5/services/BaseMap/Ortofoto2024/ImageServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities",
+      "version": "2024",
+      "method": "Compared roof edges, openings and arch positions against 20 cm aerial imagery in EPSG:7791."
     }
   ]
 }
