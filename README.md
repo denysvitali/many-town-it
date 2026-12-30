@@ -1,6 +1,6 @@
 # many-town-it
 
-[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds landmarks in each city, including ten around [Piazza San Marco](https://many.town/venezia/) in Venice.
+[many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds landmarks in each city, including fourteen around [Piazza San Marco](https://many.town/venezia/) in Venice.
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover every tile intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads. It uses mapped building heights and levels where available and estimates missing details.
 
@@ -23,6 +23,12 @@ The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it
 | Venezia (Venice) | [Torre dell'orologio](models/it/ven/venezia/torre-dell-orologio.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/410344943) |
 | Venezia (Venice) | [Colonna di San Marco](models/it/ven/venezia/colonna-di-san-marco.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/430963095) |
 | Venezia (Venice) | [Colonna di San Teodoro](models/it/ven/venezia/colonna-di-san-teodoro.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/431003750) |
+| Venezia (Venice) | [Pennone sud](models/it/ven/venezia/pennone-sud.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/452881874) |
+| Venezia (Venice) | [Pennone centrale](models/it/ven/venezia/pennone-centrale.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/452881879) |
+| Venezia (Venice) | [Pennone nord](models/it/ven/venezia/pennone-nord.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/452881884) |
+| Venezia (Venice) | [Loggetta del Sansovino](models/it/ven/venezia/loggetta-del-sansovino.glb) | [OpenStreetMap](https://www.openstreetmap.org/way/252637694) |
+
+The Venice layout also places [gondolas](models/it/ven/venezia/gondola.glb) alongside the piers, [lanterns](models/it/ven/venezia/fanale.glb) on the Piazzetta and [café tables](models/it/ven/venezia/caffe.glb) along the arcades.
 
 ## Sources and licences
 

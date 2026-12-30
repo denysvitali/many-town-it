@@ -47,3 +47,9 @@ The 26 December 2026 Geofabrik Nord-Est extract supplies the names, footprints a
 - [Colonna di San Marco](https://www.openstreetmap.org/way/430963095/history/26) and [Colonna di San Teodoro](https://www.openstreetmap.org/way/431003750/history/26) use the mapped stepped bases. The winged lion and saint are stylized silhouettes.
 
 Original CC0 geometry. Heights, materials and decorative details are inferred. Some mapped heights describe only part of a structure, such as the first step of a column, so these models make no surveyed height claims.
+
+### Square details
+
+- The [Loggetta del Sansovino](https://www.openstreetmap.org/way/252637694/history/8) and the three flagstaff bases ([south](https://www.openstreetmap.org/way/452881874/history/3), [centre](https://www.openstreetmap.org/way/452881879/history/4), [north](https://www.openstreetmap.org/way/452881884/history/3)) use the same extract. The flagstaff names describe their positions. Pole heights, bronze fittings, flag designs and the Loggetta reliefs are interpretations.
+- [Piazza San Marco](https://www.openstreetmap.org/way/446393127/history/13) anchors the pale paving bands on the mapped pedestrian surface. The [square, flagstaffs and Loggetta](https://www.italyscapes.com/places/veneto/venice/see/st-marks-square/) informed the design. The pattern follows the taper of the square. Its spacing, lanterns and café layouts are approximate.
+- Gondolas and mooring posts use inferred positions between the mapped piers along the [Molo](https://www.openstreetmap.org/way/175820932). The boats, tables and flags illustrate a possible arrangement on a single day.
