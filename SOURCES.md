@@ -106,6 +106,10 @@ Original CC0 geometry. Heights, materials and decorative details are inferred. S
 - The [Fontego dei Tedeschi](https://www.openstreetmap.org/way/138803475/history/12), [Palazzo dei Camerlenghi](https://www.openstreetmap.org/way/138800761/history/11), [Ca' Ruzzini](https://www.openstreetmap.org/way/138800413/history/10) and [Palazzo Civran](https://www.openstreetmap.org/way/449268089/history/2) follow their mapped outlines in the same December extract.
 - These are original CC0 interpretations. Façades, rooflines, carvings, step heights, water clearance and gondola positions are approximate.
 
+### Ponte di Sant’Andrea
+
+The [People Mover](https://www.openstreetmap.org/way/172065179) spans [Ponte di Sant’Andrea](https://www.openstreetmap.org/way/556222869). Pier locations and cantilever lengths are inferred to keep the bridge and its [western](https://www.openstreetmap.org/way/14336228) and [eastern](https://www.openstreetmap.org/way/1064859239) approaches clear.
+
 ### Rio dei Tolentini
 
 [San Nicola da Tolentino](https://www.openstreetmap.org/way/138841815/history/17) follows the church outline in the 26 December 2026 north-east Italy extract. OpenStreetMap ways 817545718 and 817545721–730 give the positions and heights of the main volumes, including the [portico](https://www.openstreetmap.org/way/817545722) and [bell tower](https://www.openstreetmap.org/way/817545721). Photographs of the [church entrance](https://commons.wikimedia.org/wiki/File%3AChiesa_di_San_Nicola_da_Tolentino_%28Venice%29.jpg) and [the view along the canal](https://commons.wikimedia.org/wiki/File%3AVenezia_-_Rio_and_Fondamenta_dei_Tolentini_with_view_to_San_Nicola_da_Tolentino.jpg) informed the columns, brickwork and belfry. The trim, windows, roof pitches and colours are approximate. The model is original CC0 geometry and contains no photography.

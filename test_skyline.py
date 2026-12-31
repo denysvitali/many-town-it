@@ -84,6 +84,32 @@ class SurveyTests(unittest.TestCase):
             found = surveyed({tile(43.773, 11.252): "firenze"}, [data, data])
             self.assertEqual(set(found), {"osm:node/1", "osm:way/5", "osm:relation/8"})
 
+    def test_people_mover_clears_sant_andrea(self):
+        # OSM 556222869 and approaches 14336228, 1064859239 in local east/south metres.
+        bridge = LineString([(17.4, 5.4), (47.5, 28.7)]).buffer(3)
+        path = LineString([(-15.7, -18.4), (-1.6, -9), (16.3, 4.4), (49.2, 29.8),
+                           (79.3, 52.9), (96.3, 66.3), (144.9, 104.8), (156.1, 114.4)])
+        clearance = bridge.union(path.buffer(1.5))
+        data = (ROOT / "models/it/ven/venezia/people-mover-172065179.glb").read_bytes()
+        end = 20 + struct.unpack_from("<I", data, 12)[0]
+        gltf = json.loads(data[20:end])
+
+        def values(index, fmt):
+            accessor = gltf["accessors"][index]
+            view = gltf["bufferViews"][accessor["bufferView"]]
+            start = end + 8 + view.get("byteOffset", 0) + accessor.get("byteOffset", 0)
+            stride = view.get("byteStride", struct.calcsize(fmt))
+            return [struct.unpack_from(fmt, data, start + i * stride) for i in range(accessor["count"])]
+
+        for prim in gltf["meshes"][0]["primitives"]:
+            vertices = values(prim["attributes"]["POSITION"], "<fff")
+            indices = iter(values(prim["indices"], "<H"))
+            for triangle in zip(indices, indices, indices):
+                points = [vertices[i] for i, in triangle]
+                if min(y for x, y, z in points) < 6:
+                    footprint = LineString([(x, z) for x, y, z in points]).convex_hull
+                    self.assertTrue(clearance.disjoint(footprint), footprint)
+
     def test_embedded_textures(self):
         # The object viewer can fall back silently to a solid colour.
         paths = list((ROOT / "models").rglob("*.glb"))
