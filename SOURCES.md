@@ -2,6 +2,26 @@
 
 The models are architectural interpretations. Each entry describes the references and the details that were approximated.
 
+## Surface textures
+
+The GLBs embed colour maps derived from [Poly Haven’s CC0 assets](https://polyhaven.com/license). The scans supply generic surface detail. Their colours were adjusted to work with each model’s existing material tints. Scales and repetitions are approximate.
+
+- Amal Kumar · [Clay Roof Tiles](https://polyhaven.com/a/clay_roof_tiles), [Painted Plaster Wall](https://polyhaven.com/a/painted_plaster_wall)
+- Rob Tuytel · [Roof Slates 02](https://polyhaven.com/a/roof_slates_02), [White Sandstone Blocks 02](https://polyhaven.com/a/white_sandstone_blocks_02), [Marble 01](https://polyhaven.com/a/marble_01), [Asphalt 02](https://polyhaven.com/a/asphalt_02), [Wood Planks Grey](https://polyhaven.com/a/wood_planks_grey), [Metal Plate 02](https://polyhaven.com/a/metal_plate_02)
+- Dimitrios Savva and Rob Tuytel · [Brick Wall 001](https://polyhaven.com/a/brick_wall_001)
+- Dimitrios Savva and Dario Barresi · [Brushed Concrete 2](https://polyhaven.com/a/brushed_concrete_2)
+- eye-candy.xyz · [Stone Wall 03](https://polyhaven.com/a/stone_wall_03)
+
+The Torre dell’Orologio in Venezia uses an AI-generated architectural study for the colour and relief of the lion, Madonna and astronomical dial. The 24-hour ring, clock hand, balustrades, figures and bell have separate geometry. The ornament, time displays, rear elevation and pose of the figures are interpretations.
+
+## Pisa, Bologna and Verona
+
+Footprints and mapped names come from OpenStreetMap, retrieved on 31 December 2026. © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright).
+
+- [Torre di Pisa](https://www.openstreetmap.org/relation/12982355) · The model follows the circular base and mapped height. The southward lean, six galleries, capitals and bell chamber are approximate.
+- [Asinelli](https://www.openstreetmap.org/way/46965352) and [Garisenda](https://www.openstreetmap.org/way/46965353) · The separate shafts follow the orientation and heights of the mapped buildings. [Bologna Welcome](https://www.bolognawelcome.com/en/places/towers-historic-buildings/the-two-towers-garisenda-and-degli-asinelli-eng) describes the two towers. The taper, brickwork, window positions and lean are inferred. The upper part of Garisenda extends beyond its footprint.
+- [Arena di Verona](https://www.openstreetmap.org/relation/311873) · The two mapped rings locate the elliptical seating bowl and central opening. The rows, arch profiles and surviving section of the outer wall are approximations. The model omits temporary stage equipment.
+
 ## Motorways and rest areas
 
 [Geofabrik’s Italy extract of 29 December 2026](https://download.geofabrik.de/europe/italy/italy-261229.osm.pbf) supplies the road geometry, tags, site records and building outlines. © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright). The three GeoJSON layers are derived databases under ODbL. The checksum is in [motorways.toml](motorways.toml). Complete ways can extend over the border.

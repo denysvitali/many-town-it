@@ -2,7 +2,18 @@
 
 [many.town](https://many.town) builds Firenze, Genova, Milano, Roma, Trieste and Venezia from open map data at real-world scale. This package adds original 3D landmarks, from the shops and arches of [Ponte Vecchio](models/it/tos/firenze/ponte-vecchio.glb) to the steel frame of [Torre Branca](models/it/lom/milano/torre-branca.glb) in [Parco Sempione](https://many.town/#45.4744858,9.1729516,233.7,181.2,-21.3).
 
-![Nine landmark models rendered by many-town, including Ponte Vecchio, the cathedral and Palazzo Vecchio in Firenze](landmarks.png)
+## Textured landmarks
+
+[![The winged lion and astronomical clock on Torre dell’Orologio in the Many Town object viewer](previews/torre-dell-orologio.webp)](models/it/ven/venezia/torre-dell-orologio.glb)
+
+The [object viewer](https://many.town/objects/) reads surface textures embedded in each GLB. The map and offline preview renderer can show different detail because they use material colours. See [surface credits and modelling limits](SOURCES.md#surface-textures).
+
+| Pisa | Bologna | Verona |
+| --- | --- | --- |
+| [![Leaning tower with six galleries](previews/torre-di-pisa.webp)](models/it/tos/pisa/torre-di-pisa.glb) | [![Torre degli Asinelli](previews/torre-degli-asinelli.webp)](models/it/emr/bologna/torre-degli-asinelli.glb) | [![Arena di Verona](previews/arena-di-verona.webp)](models/it/ven/verona/arena-di-verona.glb) |
+| Torre di Pisa | Asinelli and nearby [Garisenda](models/it/emr/bologna/torre-garisenda.glb) | Arena di Verona |
+
+Pisa, Bologna and Verona have individual landmark models. The municipal survey still covers the six cities above. [Compare nine landmarks in the offline renderer](landmarks.png).
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover tiles intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads.
 

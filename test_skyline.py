@@ -84,9 +84,51 @@ class SurveyTests(unittest.TestCase):
             found = surveyed({tile(43.773, 11.252): "firenze"}, [data, data])
             self.assertEqual(set(found), {"osm:node/1", "osm:way/5", "osm:relation/8"})
 
+    def test_embedded_textures(self):
+        # The object viewer can fall back silently to a solid colour.
+        paths = list((ROOT / "models").rglob("*.glb"))
+        total = sum(p.stat().st_size for p in [*paths, ROOT / "features.jsonl", ROOT / "manifest.json"])
+        self.assertLessEqual(total, 500_000_000)
+        for path in paths:
+            with self.subTest(path=path), path.open("rb") as file:
+                file.seek(12)
+                length, chunk = struct.unpack("<I4s", file.read(8))
+                self.assertEqual(chunk, b"JSON")
+                gltf = json.loads(file.read(length))
+                size, chunk = struct.unpack("<I4s", file.read(8))
+                self.assertEqual(chunk, b"BIN\0")
+                start = file.tell()
+                used = set()
+                for mesh in gltf["meshes"]:
+                    for prim in mesh["primitives"]:
+                        material = gltf["materials"][prim["material"]]
+                        texture = material["pbrMetallicRoughness"].get("baseColorTexture")
+                        if not texture:
+                            continue
+                        attrs = prim["attributes"]
+                        coords = gltf["accessors"][attrs["TEXCOORD_0"]]
+                        self.assertEqual(coords["type"], "VEC2")
+                        self.assertEqual(coords["count"], gltf["accessors"][attrs["POSITION"]]["count"])
+                        if coords["componentType"] != 5126:
+                            self.assertIn(coords["componentType"], (5121, 5123))
+                            self.assertTrue(coords["normalized"])
+                        used.add(gltf["textures"][texture["index"]]["source"])
+                self.assertTrue(used)
+                for index in used:
+                    image = gltf["images"][index]
+                    view = gltf["bufferViews"][image["bufferView"]]
+                    offset = view.get("byteOffset", 0)
+                    self.assertLessEqual(offset + view["byteLength"], size)
+                    file.seek(start + offset)
+                    signature = {"image/jpeg": b"\xff\xd8", "image/png": b"\x89PNG"}[image["mimeType"]]
+                    self.assertEqual(file.read(len(signature)), signature)
+
     def test_city_landmarks_have_meshes_even_when_tags_are_incomplete(self):
         catalogue(ROOT)
         landmarks = {
+            "bologna": "torre-degli-asinelli torre-garisenda",
+            "pisa": "torre-di-pisa",
+            "verona": "arena-di-verona",
             "firenze": "santa-maria-del-fiore cupola-del-brunelleschi campanile-di-giotto "
                        "palazzo-vecchio torre-di-arnolfo galleria-degli-uffizi palazzo-pitti "
                        "ponte-vecchio ponte-santa-trinita",
@@ -94,7 +136,7 @@ class SurveyTests(unittest.TestCase):
             "milano": "duomo-di-milano torre-branca",
             "roma": "colosseo pantheon castel-santangelo ponte-sant-angelo",
             "trieste": "castello-di-miramare faro-della-vittoria",
-            "venezia": "ponte-di-rialto ponte-dell-accademia ponte-dei-sospiri santa-maria-della-salute",
+            "venezia": "torre-dell-orologio ponte-di-rialto ponte-dell-accademia ponte-dei-sospiri santa-maria-della-salute",
         }
         present = set()
         for line in (ROOT / "features.jsonl").read_text().splitlines():
