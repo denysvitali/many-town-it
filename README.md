@@ -8,6 +8,17 @@ The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it
 
 ## Motorways and rest areas
 
+### Three stops on Italy’s autostrade
+
+| A8 · Villoresi Ovest | A4 · Limenella | A1 · La Macchia Est |
+| --- | --- | --- |
+| [![Three white arches around the glazed rotunda at Villoresi Ovest](previews/villoresi-ovest.webp)](models/it/motorways/autogrill-restaurant-214108591.glb) | [![Limenella’s restaurant bridge with a row of faceted windows](previews/limenella.webp)](models/it/motorways/autogrill-bridge-132019827.glb) | [![Twin masts above the sweeping roof at La Macchia Est](previews/la-macchia-est.webp)](models/it/motorways/autogrill-restaurant-66454467.glb) |
+| Three split arches carry the sign above a circular dining room. | A row of polygonal windows looks down on passing traffic. | Cables stretch from two masts to the edges of the canopy. |
+
+Select a render for its GLB file. To turn a model in the **many.town 3D viewer**, open [Prenestina Est](https://many.town/objects/#autogrill-restaurant-219134778) or [Prenestina Ovest](https://many.town/objects/#autogrill-restaurant-321554370).
+
+### Network and coverage
+
 [Highways](highways.geojson.gz) contains 101,268 OpenStreetMap ways across Italy, including motorway and trunk carriageways and their ramps. Unzip it to open the lines in a GIS alongside [the stops](stops.geojson). Both layers use longitude, latitude.
 
 The [stop index](stops.geojson) covers 968 service areas, 720 rest areas and 17 additional food outlets. Each record points to the nearest main road by way ID. The 238 records marked `"autogrill":true` indicate a possible association with the brand. A single location can have multiple records.
