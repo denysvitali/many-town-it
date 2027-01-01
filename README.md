@@ -6,7 +6,7 @@
 
 [![The winged lion and astronomical clock on Torre dell’Orologio in the Many Town object viewer](previews/torre-dell-orologio.webp)](models/it/ven/venezia/torre-dell-orologio.glb)
 
-The [object viewer](https://many.town/objects/) reads surface textures embedded in each GLB. The map and offline preview renderer can show different detail because they use material colours. See [surface credits and modelling limits](SOURCES.md#surface-textures).
+The [object viewer](https://many.town/objects/) reads surface textures embedded in each GLB. The map uses material colours at a distance and when a tile reaches its texture limit. See [surface credits and modelling limits](SOURCES.md#surface-textures).
 
 | Pisa | Bologna | Verona |
 | --- | --- | --- |

@@ -12,6 +12,12 @@ The GLBs embed colour maps derived from [Poly Haven’s CC0 assets](https://poly
 - Dimitrios Savva and Dario Barresi · [Brushed Concrete 2](https://polyhaven.com/a/brushed_concrete_2)
 - eye-candy.xyz · [Stone Wall 03](https://polyhaven.com/a/stone_wall_03)
 
+The Colosseo uses separate patterns for pitted travertine, tufa and thin brick courses. At San Marco the metal seams follow the domes and the bell tower shares the basilica’s brick and sheet textures. The Torre di Pisa and Campanile di Giotto use veined marble with separate finishes for the cut blocks and mouldings. These interpretations combine procedural variation with additional CC0 scans from Poly Haven.
+
+- Charlotte Baglioni · [Stone Tile Wall](https://polyhaven.com/a/stone_tile_wall)
+- Rob Tuytel · [Brick Wall 11](https://polyhaven.com/a/brick_wall_11), [Sandstone Cracks](https://polyhaven.com/a/sandstone_cracks), [Sandstone Blocks 05](https://polyhaven.com/a/sandstone_blocks_05)
+- Amal Kumar · [Marble Rock 01](https://polyhaven.com/a/marble_rock_01), [Marble Rock 02](https://polyhaven.com/a/marble_rock_02)
+
 The Torre dell’Orologio in Venezia uses an AI-generated architectural study for the colour and relief of the lion, Madonna and astronomical dial. The 24-hour ring, clock hand, balustrades, figures and bell have separate geometry. The ornament, time displays, rear elevation and pose of the figures are interpretations.
 
 ## Pisa, Bologna and Verona
