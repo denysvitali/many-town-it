@@ -22,9 +22,12 @@ The Torre dell’Orologio in Venezia uses an AI-generated architectural study fo
 
 ## Pisa, Bologna and Verona
 
-Footprints and mapped names come from OpenStreetMap, retrieved on 31 December 2026. © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright).
+Footprints and mapped names come from OpenStreetMap, retrieved on 31 December 2026 and 1 January 2027. © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright).
 
 - [Torre di Pisa](https://www.openstreetmap.org/relation/12982355) · The model follows the circular base and mapped height. The southward lean, six galleries, capitals and bell chamber are approximate.
+- [Battistero di San Giovanni](https://www.openstreetmap.org/way/22945162) · The circular footprint and height follow the mapped chapel. The dome combines a tiled western half and a lead eastern half. The arcades, pinnacles and lantern are approximate.
+- [Cattedrale di Santa Maria Assunta](https://www.openstreetmap.org/way/22945163) · The nave, transepts, apses and oval dome follow the footprint and mapped building parts. The façade galleries and marble bands are inferred.
+- [Camposanto Monumentale](https://www.openstreetmap.org/relation/154289) · Both rings locate the cloister and its open court. The roof pitch, bays and portals are approximate. The three models reuse the tower’s marble texture with procedural roof finishes. This [aerial view of Piazza dei Miracoli](https://www.obletsvet.cz/pruvodce/italie/pisa/piazza-dei-miracoli) informed their roof shapes and colours.
 - [Asinelli](https://www.openstreetmap.org/way/46965352) and [Garisenda](https://www.openstreetmap.org/way/46965353) · The separate shafts follow the orientation and heights of the mapped buildings. [Bologna Welcome](https://www.bolognawelcome.com/en/places/towers-historic-buildings/the-two-towers-garisenda-and-degli-asinelli-eng) describes the two towers. The taper, brickwork, window positions and lean are inferred. The upper part of Garisenda extends beyond its footprint.
 - [Arena di Verona](https://www.openstreetmap.org/relation/311873) · The two mapped rings locate the elliptical seating bowl and central opening. The rows, arch profiles and surviving section of the outer wall are approximations. The model omits temporary stage equipment.
 

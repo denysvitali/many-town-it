@@ -153,7 +153,7 @@ class SurveyTests(unittest.TestCase):
         catalogue(ROOT)
         landmarks = {
             "bologna": "torre-degli-asinelli torre-garisenda",
-            "pisa": "torre-di-pisa",
+            "pisa": "torre-di-pisa battistero-di-san-giovanni duomo-di-pisa camposanto-monumentale",
             "verona": "arena-di-verona",
             "firenze": "santa-maria-del-fiore cupola-del-brunelleschi campanile-di-giotto "
                        "palazzo-vecchio torre-di-arnolfo galleria-degli-uffizi palazzo-pitti "

@@ -17,6 +17,12 @@ Pisa, Bologna and Verona have individual landmark models. The municipal survey s
 
 The [city regions](https://github.com/denysvitali/many-town/tree/main/regions/it) cover tiles intersecting the six municipal boundaries, including Venice’s pedestrian islands and mainland districts. The [builder](https://github.com/denysvitali/many-town/blob/main/docs/maps.md#full-municipal-coverage) retains tiles without motor roads.
 
+### Piazza dei Miracoli
+
+![Pisa’s Baptistery, Camposanto, cathedral and Leaning Tower viewed from the south](previews/piazza-dei-miracoli.webp)
+
+From left to right, the [Baptistery](models/it/tos/pisa/battistero-di-san-giovanni.glb), [cathedral](models/it/tos/pisa/duomo-di-pisa.glb) and [Leaning Tower](models/it/tos/pisa/torre-di-pisa.glb) stand in front of the [Camposanto](models/it/tos/pisa/camposanto-monumentale.glb). This offline preview shows the four models without the map’s landscaping.
+
 ## Motorways and rest areas
 
 ### Three stops on Italy’s autostrade
